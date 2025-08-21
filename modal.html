@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  </head>
+  <body>
+    <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body modal-dialog modal-dialog-scrollable">
+        <form>
+            <div class="mb-3">
+            <label for="Name">Name</label>
+            <input type="text" name="Name" id="Name"><br><br>
+            </div>
+            <div class="mb-3">
+            <label for="Email">Email</label>
+            <input type="email" name="Email" id="Email"><br><br>
+            </div>
+            <label for="Password">Password</label>
+            <input type="password" name="Password" id="Password"><br><br>
+            <label for="State">Enter your state</label>
+            <select class="state" id="state">
+            <option value="KA">Karnataka</option>
+            <option value="TN">Tamil nadu</option>
+            <option value="AP">Andhra pradesh</option>
+            </select>
+        </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+    <div class="modal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Modal title</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Modal body text goes here.</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary">Save changes</button>
+      </div>
+    </div>
+  </div>
+</div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous">
+        
+    </script>
+    <div class="row">
+  <div class="col-4">
+    <div id="list-example" class="list-group">
+      <a class="list-group-item list-group-item-action" href="#list-item-1">Item 1</a>
+      <a class="list-group-item list-group-item-action" href="#list-item-2">Item 2</a>
+      <a class="list-group-item list-group-item-action" href="#list-item-3">Item 3</a>
+      <a class="list-group-item list-group-item-action" href="#list-item-4">Item 4</a>
+    </div>
+  </div>
+  <div class="col-8">
+    <div data-bs-spy="scroll" data-bs-target="#list-example" data-bs-smooth-scroll="true" class="scrollspy-example" tabindex="0">
+      <h4 id="list-item-1">Item 1</h4>
+      <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Eligendi maxime a ex corporis dolorem quaerat mollitia reprehenderit laborum suscipit perferendis quisquam eveniet deserunt nam labore quis molestiae nobis nulla quae temporibus ut minima, vel non maiores beatae. Exercitationem inventore incidunt consectetur deserunt numquam quasi sunt recusandae ipsam corrupti nemo libero voluptates illo esse saepe ducimus dolore quisquam ut, non voluptatem.</p>
+      <h4 id="list-item-2">Item 2</h4>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga in sunt dolorem ex corrupti consequuntur expedita, officia, iusto repellat, laboriosam rerum repellendus a facere quibusdam voluptates libero sequi velit inventore officiis. Architecto quos sed id quisquam animi mollitia accusamus consectetur cum? Optio, quis. Molestiae voluptatibus facere quod recusandae, voluptate rerum et voluptates rem ullam laboriosam error architecto atque a molestias, mollitia autem quam, velit numquam. Ducimus, soluta! Enim veniam cumque officiis nisi illum consequatur voluptas repudiandae ipsam possimus odio, molestias perferendis, omnis porro nesciunt facilis animi, vitae quo minima ea quas in. Voluptatum libero illum sint, id quos similique harum!</p>
+      <h4 id="list-item-3">Item 3</h4>
+      <p>lorem500Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem soluta impedit, dolor ipsa possimus beatae dolore ex qui doloribus debitis doloremque, corrupti tempora accusamus officia magni consequatur sunt magnam sequi, nemo itaque non quaerat cupiditate? Ipsa esse temporibus eum praesentium? Tenetur, accusamus consectetur nisi doloribus provident soluta aut ab dolore?</p>
+      <h4 id="list-item-4">Item 4</h4>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet quo in voluptas aperiam officiis, vero eaque nesciunt quibusdam debitis suscipit recusandae tempora eligendi error a facilis, adipisci iste eveniet. Modi repellendus debitis eos tempora officiis quod laborum dolorum harum dolores. Veniam, sint? Facilis dolores tempora qui non. Distinctio tempora ea eius autem qui consequatur quae vero at reprehenderit pariatur sit ratione quas illo, cum a itaque! Aspernatur, fuga natus distinctio iusto veniam iure similique! A sapiente quod quisquam distinctio ducimus, officia illum ex minima rem laudantium fugit, dolores culpa. Tempora, unde quis iusto ad eum voluptatem aut ex explicabo accusamus velit? Reprehenderit saepe itaque aliquam eius magnam pariatur dolore labore, repellendus voluptatibus perferendis error quibusdam quidem. Aperiam debitis expedita corporis at vel modi tempore quia quis dignissimos vitae explicabo dolor iusto, tenetur cumque suscipit id reprehenderit perferendis incidunt possimus, quo consectetur soluta rem atque! Soluta nostrum hic distinctio dolore, quis nulla. Vel sint unde nostrum rem quibusdam, nisi, magnam illo nesciunt, porro id ducimus voluptate nobis quae! Illo praesentium dolores quidem nemo sint. Deleniti amet distinctio illo sit, earum error inventore ad! Possimus tempora quibusdam, officia sunt distinctio tempore nulla repellat veniam repudiandae quidem ullam, voluptates obcaecati aperiam iure, eum magnam illo! Excepturi voluptate at id dolore molestiae sunt aspernatur sed, minus magnam accusamus, totam, accusantium ipsum! Architecto, iusto perspiciatis! Laborum iusto eligendi laudantium ex veritatis consequatur, provident atque vitae blanditiis nulla, fuga dolore deleniti vero obcaecati, itaque ab ducimus commodi exercitationem. Inventore asperiores perferendis impedit voluptate molestiae tenetur laudantium corporis assumenda maiores, expedita corrupti sit, doloremque quam vel fugit? Qui accusamus aut magnam provident excepturi voluptates voluptas nisi nulla necessitatibus veniam praesentium incidunt illo velit placeat sapiente sunt, amet ut libero sed adipisci, dolores architecto harum doloribus? Id molestias officiis beatae inventore vitae corporis soluta nihil ex ad dignissimos? Voluptatum non consequatur veritatis veniam sunt repudiandae animi cum amet asperiores impedit doloremque adipisci eligendi maiores laboriosam iste dicta, expedita, voluptatem quia quidem voluptates aspernatur? Beatae laborum facilis quae? Architecto hic beatae officia sed quod atque possimus voluptatibus et ratione, sit distinctio sapiente veritatis harum eaque. Itaque ex numquam laborum eius, veritatis consequatur ducimus dicta non quidem, mollitia eaque tempora sed quaerat dolor impedit dolores omnis. Reiciendis vel facilis sequi esse repudiandae velit dolor mollitia eaque itaque placeat doloribus voluptatum harum nobis tenetur, maxime omnis dolorum incidunt ea quasi totam soluta perspiciatis nam? Error dicta vel magnam ducimus sed explicabo sapiente ex libero aut, porro eius laboriosam harum. Illo aliquid facere ullam vel tempore earum incidunt. Maiores maxime voluptatibus voluptas exercitationem! A soluta fugit rerum suscipit dolores alias, dicta iste fuga itaque porro sed adipisci ipsam deserunt aliquam dolorem vitae quam reiciendis ad atque in error voluptatum. Eveniet alias magni consectetur molestias omnis laudantium aperiam, quod quas ipsam est unde adipisci totam suscipit mollitia quaerat eum ipsum sed distinctio sapiente harum consequuntur. Ratione sequi omnis, vitae quod ipsa enim voluptas dolores vero nostrum voluptatem eligendi fugiat aliquid assumenda quos dolore, debitis molestias voluptatum autem, ex cum esse libero suscipit tempore.Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officia, alias explicabo pariatur dolor quaerat impedit consequuntur eum nulla accusamus repellat quos cumque asperiores esse obcaecati cum numquam modi quas nesciunt. Corrupti temporibus dolor eius consequatur aut officiis deleniti delectus consectetur a ex, repellat quo excepturi minus vel asperiores debitis? Deleniti.</p>
+    </div>
+  </div>
+</div>
+  </body>
+</html>
